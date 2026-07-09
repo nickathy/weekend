@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070b16">
+  <title>weekend.py</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍸</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main id="stage">
+
+    <!-- the terminal -->
+    <section id="terminal" class="terminal" aria-live="polite">
+      <div class="titlebar">
+        <div class="dots">
+          <span class="dot d-red"></span>
+          <span class="dot d-yellow"></span>
+          <span class="dot d-green"></span>
+        </div>
+        <div class="title">ruby@mckbook — weekend.py — 80×24</div>
+      </div>
+      <div class="term-body" id="termBody">
+        <div id="termOut"></div>
+      </div>
+    </section>
+
+    <!-- tiny progress line: fri ● sat ○ sun ○ -->
+    <div id="progress" class="progress" hidden></div>
+
+    <!-- persistent countdown: > nick arrives in ... -->
+    <div id="countdown" class="countdown" hidden>
+      <span class="cd-dot"></span><span id="cdText"></span>
+    </div>
+
+    <!-- finale: ticket + calendar buttons + outro -->
+    <section id="ticketArea" hidden></section>
+
+  </main>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/canvas-confetti/1.9.3/confetti.browser.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
